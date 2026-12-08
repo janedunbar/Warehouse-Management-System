@@ -1,23 +1,28 @@
-# Hotel-Management-System
-A hotel management application developed to manage hotel operations, including room reservations, guest information, bookings, and administrative tasks.
-# Hotel Management System
+# Warehouse Management System
 
 ## About the Project
 
-The Hotel Management System is a Java-based application developed to demonstrate the use of programming concepts in managing hotel operations. The system is designed to organize essential hotel activities, such as guest registration, room management, reservations, and booking records.
+The Warehouse Management System is a Java-based application developed to simplify and organize warehouse operations. It focuses on managing inventory, maintaining product records, monitoring stock levels, and improving the organization of warehouse resources.
+
+The project demonstrates the application of Java programming and software engineering principles to a practical inventory management scenario.
 
 ## Project Objectives
-- Manage guest information and registration.
-- Organize hotel room details and availability.
-- Handle room reservations and bookings.
-- Apply object-oriented programming principles to a practical business scenario.
+
+- Manage and organize product information.
+- Track inventory and stock levels.
+- Maintain accurate product records.
+- Support efficient warehouse inventory management.
+- Apply object-oriented programming concepts to a real-world business scenario.
 
 ## Technologies Used
+
 - Java
 - Object-Oriented Programming (OOP)
 
 ## Learning Outcomes
-This project provides practical experience in Java programming, problem-solving, application development, and applying software engineering concepts to real-world scenarios.
+
+Through this project, I developed practical experience in Java programming, data management, logical problem-solving, and applying software development concepts to warehouse operations.
 
 ## Project Type
+
 Academic Software Engineering Project.
